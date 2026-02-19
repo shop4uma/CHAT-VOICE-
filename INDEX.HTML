@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Chat Maro4All</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-wrapper">
+        <div class="header-webcams">
+            <div class="cam-box">Client 1</div>
+            <div class="cam-box" style="background: white; border: 2px solid orange;">Aperçu Vidéo</div>
+            <div class="cam-box">Client 3</div>
+            <div class="cam-box">Client 4</div>
+            <div class="cam-box">Client 5</div>
+        </div>
+
+        <div class="main-layout">
+            <div class="sidebar">
+                <div class="panel-header">Utilisateurs (12)</div>
+                <div style="flex:1; padding:5px;">
+                    <div>👤 nadir - (He)</div>
+                    <div>👤 Amine</div>
+                    <div>👤 Barcelona</div>
+                </div>
+                <button class="btn-talk">TALK</button>
+            </div>
+
+            <div class="chat-window">
+                <div id="message-display">
+                    <div class="msg-line"><span class="nick-nadir">nadir:</span> khod rahtek</div>
+                    <div class="msg-line"><span class="nick-amine">amine:</span> nahdar</div>
+                </div>
+                <div class="input-section">
+                    <div class="toolbar-btns"><b>B</b> <i>I</i> <u>U</u> 🎨 😊</div>
+                    <textarea id="msg-input"></textarea>
+                    <div style="text-align:right;">
+                        <button id="send-btn" style="background:#b5d1f1; border:1px solid #777;">Envoyer</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar">
+                <div class="panel-header">Info Box</div>
+                <div style="padding:10px; font-size:11px;">
+                    <p>Salon: Hall</p>
+                    <p>En ligne: 12</p>
+                    <hr>
+                    <button style="width:100%">Rafraîchir</button>
+                    <button style="width:100%; color:red;">Quitter</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

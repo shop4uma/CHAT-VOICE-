@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebChat Spécial</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="chat-container">
+        <div id="status-bar">Chat Vocal Actif</div>
+        <div id="messages"></div>
+        <div class="controls">
+            <input type="text" id="message-input" placeholder="Écrivez ici...">
+            <button id="send-btn">Envoyer</button>
+            <button id="voice-btn">🎤</button>
+        </div>
+    </div>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
