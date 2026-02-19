@@ -1,0 +1,22 @@
+{
+  "name": "chat-voice-maro-interface",
+  "version": "1.0.0",
+  "description": "Application de chat vocal avec interface personnalisée Casa-Voice",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "chat",
+    "voice",
+    "socket.io",
+    "interface-special"
+  ],
+  "author": "AI-Collaborator",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "socket.io": "^4.7.2"
+  }
+}
